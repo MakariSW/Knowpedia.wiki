@@ -2,7 +2,8 @@
 No. Knowpedia is a fully open-source project operated by the Knowpedia community. Therefore, the account is simply located under the project leader. Right now the project is lead by the founder & PL @Marhalish.
 
 # What technologies does the project use?
-NodeJs - https://nodejs.org/
+### NodeJs
+https://nodejs.org/
 
 ### VueJS 
 Website: https://vuejs.org/
